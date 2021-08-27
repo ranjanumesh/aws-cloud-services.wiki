@@ -1,3 +1,3 @@
 Welcome to the aws-training wiki!
 
-AWS offers wide variety of services which is often looked overwhelmingly and it may seem like trying to swim across ocean! Thankfully, we don't have to swim all ocean to enjoy the swim in ocean but focus on areas where we want to and take a deep dive at specific places. Ok! enough of analogy. Keep reading and I hope this wiki should give better start on knowing aws better for all. Enjoy reading!!
+AWS offers wide variety of services which is often looked overwhelmingly and it may seem like trying to swim across ocean! Thankfully, we don't have to swim all ocean to enjoy the swim in ocean but focus on areas where we want/need/like to go and take a deep dive at specific places. Ok! enough of analogy. Keep reading and I hope this wiki should give good start on knowing AWS better for all. Enjoy reading!!
